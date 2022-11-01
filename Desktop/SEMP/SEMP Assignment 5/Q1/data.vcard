@@ -1,0 +1,16 @@
+NAME:First-Name
+CLASS:Last-Name
+DIVISION:Class
+TEL;TYPE=CELL:Divison,Email
+NAME:Jay
+CLASS:Chitale
+DIVISION:COMP
+TEL;TYPE=CELL:1,jaychitale@gmail.com
+NAME:Shubham
+CLASS:Jagtap
+DIVISION:CIVIL
+TEL;TYPE=CELL:2,water@gmail.com
+NAME:Donald
+CLASS:Trump
+DIVISION:MECH
+TEL;TYPE=CELL:1,fire@gmail.com

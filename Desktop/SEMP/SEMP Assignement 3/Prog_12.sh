@@ -1,0 +1,12 @@
+echo "Enter a number"
+read n
+num=$n
+
+f=1
+while [ $n -gt 1 ]
+do
+  f=$(($f * $n))  
+  n=$(($n - 1))      
+done
+
+echo "Factorial of $num: $f"

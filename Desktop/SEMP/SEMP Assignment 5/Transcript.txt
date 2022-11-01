@@ -1,0 +1,826 @@
+we've all read the Harvard Business
+0:01
+review article data science the sexiest
+0:03
+job of the 21st Century the authors
+0:05
+actually released that article about 10
+0:07
+years ago and have now released a
+0:08
+10-year look back taking into account
+0:10
+what the modern data industry looks like
+0:11
+with all the developments we've made in
+0:13
+the last 10 years in that article about
+0:14
+halfway down they say the Assumption in
+0:17
+2012 was that data scientists could do
+0:18
+all the required tasks in data science
+0:20
+application from conceptualizing the use
+0:22
+case to interfacing with business and
+0:23
+technology stakeholders to developing
+0:25
+the algorithm and deploying it into
+0:26
+production now however there's been a
+0:29
+proliferation of related jobs to handle
+0:31
+many of those tasks including machine
+0:32
+learning engineer data engineer AI
+0:35
+specialist analytics and AI translators
+0:37
+and data oriented product managers
+0:40
+LinkedIn reported that some of these
+0:42
+jobs as being more popular than data
+0:44
+scientists in its jobs on the rise
+0:45
+reports for 2021 and 2022 in the US
+0:47
+basically in the last few years
+0:49
+companies have realized that if you
+0:51
+throw all the work of an actual data
+0:53
+project onto the data scientists they
+0:54
+get really bogged down in the data
+0:56
+cleaning and data preparation steps of
+0:57
+that process and that's where the rise
+1:00
+of the data engineer came into effect a
+1:02
+data engineer is a software engineer
+1:03
+whose primary job is to make sure that
+1:06
+data is warehoused correctly stored
+1:08
+correctly is ported incorrectly and made
+1:11
+clean and ready for data scientists and
+1:13
+data analysts to analyze said data they
+1:16
+do this using various tools from SQL to
+1:18
+python to Java based languages so let's
+1:20
+say you want to become a data engineer
+1:21
+what do you do I myself started off as a
+1:24
+data analyst and I made sure that my
+1:25
+coding skills were up to Snuff and I
+1:27
+made sure that I was doing a lot of
+1:28
+coding in my job that way when a job
+1:30
+opportunity opened up when an interview
+1:32
+opportunity opened up for me to
+1:33
+interview as a data engineer I was ready
+1:35
+to take advantage of that opportunity
+1:36
+the path I want to talk to you about
+1:38
+today is the meta database engineer
+1:40
+profession certificate by Coursera to be
+1:42
+very clear this video is both sponsored
+1:43
+by Coursera and not all of the courses
+1:46
+in the certification are available right
+1:47
+now some of them will be available as
+1:49
+late as January 2nd 2023 but with three
+1:51
+courses available today and with two
+1:53
+more becoming available in about two
+1:54
+weeks on September 19th there's more
+1:57
+than enough content for you to get
+1:58
+started and to have enough content to go
+2:00
+until the January 2nd courses become
+2:02
+available so you guys know my channel is
+2:05
+not just some theoretical Channel it is
+2:06
+committed to helping you guys get jobs
+2:08
+so to that extent I'm very happy that
+2:10
+meta actually has a job board
+2:12
+specifically created for people who
+2:14
+graduate with this certification and the
+2:16
+other professional certifications that
+2:18
+they have according to meta themselves
+2:19
+meta is committed to helping certificate
+2:21
+holders get hired upon earning a meta
+2:23
+certificate Learners will get access to
+2:25
+the meta career programs job board which
+2:27
+is a job search platform with 200 plus
+2:29
+employers who have committed to sourcing
+2:30
+Talent through meta-certificate programs
+2:32
+currently it seems like a lot of the
+2:34
+jobs available are more for front-end
+2:35
+web devs and for people who have
+2:36
+graduated from the other meta
+2:38
+certification courses but I expect more
+2:39
+data engineering jobs will become
+2:41
+available as the certificate goes Fully
+2:43
+live by January 2nd so now let's go
+2:45
+through the actual course material and
+2:47
+I'll comment on what I think about it as
+2:49
+a practicing data engineer what I think
+2:51
+could be added and what I think they did
+2:52
+well and you can make a decision as to
+2:54
+whether this certification course is the
+2:55
+right one for you there are a couple of
+2:57
+core skills you'll want to focus on in
+2:59
+order to become a data engineer these
+3:00
+include SQL python jvm based languages
+3:04
+bash and cloud services in this course
+3:07
+you will learn how to query data really
+3:09
+well using SQL like a data analyst or a
+3:11
+data scientist using something called
+3:13
+dql or data querying language and you'll
+3:15
+also learn how to model both data
+3:18
+warehouses and actually insert data into
+3:20
+databases using something called DML or
+3:22
+ddl data modeling language and I think
+3:24
+it's data definition language like a
+3:27
+data engineer would both of these SQL
+3:29
+skills are very important to have in
+3:30
+order to become a data engineer SQL and
+3:32
+best SQL practices are covered in
+3:34
+courses one three four six and seven I'm
+3:36
+really glad that the course spends so
+3:38
+much time on SQL because SQL is probably
+3:40
+the most used technical skill for any
+3:42
+data engineer and the great thing about
+3:43
+SQL is even if you don't use it if you
+3:45
+decide not to become a data engineer the
+3:47
+skill itself is very useful even for
+3:49
+people who decide to work in business or
+3:50
+as a software developer or as a data
+3:53
+analyst or a data scientist one of the
+3:54
+most important skills that a data
+3:56
+engineer can develop in order to
+3:57
+increase their pay and their
+3:59
+desirability on the job market is the
+4:01
+ability to program and when I say
+4:03
+program I mean using it programming
+4:05
+using a language like Python Programming
+4:07
+allows you to do more complex data
+4:09
+manipulations and use distributed
+4:11
+computing Frameworks in order to process
+4:12
+large amounts of data it also allows you
+4:15
+to build out data pipelines and create
+4:17
+bespoke data apps for your data
+4:19
+scientists and your data analysts and so
+4:21
+I'm glad that they are using an
+4:23
+introduction to Python Programming
+4:24
+course in this because python is now a
+4:26
+first class citizen in the world of data
+4:27
+engineering because of things like Pi
+4:29
+spark you can now use Python to do a lot
+4:31
+of the work that could only be done with
+4:32
+jvm languages in the past speaking of
+4:34
+jvm jvm or Java virtual machine refers
+4:36
+to the actual virtual machine that runs
+4:38
+Java based code so Java programming
+4:40
+language and a lot of the distributed
+4:43
+computing systems in data engineering
+4:44
+have a Java back end to them
+4:46
+specifically Scala based learning Java
+4:48
+is not something that I would expect out
+4:50
+of a entry-level data engineer and it is
+4:52
+not covered in this course so I will say
+4:54
+that is one thing this course does not
+4:55
+cover I'm actually kind of glad that
+4:57
+they don't though because the
+4:58
+combination let's say you're completely
+5:00
+brand new and this course is built for
+5:01
+people who have no experience at all
+5:02
+right learning SQL and then Python and
+5:05
+then Java is a really tall ask for
+5:07
+someone to do and so I think that the
+5:09
+better way to go about it anyways is to
+5:11
+Learn Python and SQL and you know a
+5:13
+couple of other technical skills and
+5:15
+then get a job and then while you're in
+5:17
+your job learn how to use Java
+5:18
+especially because uh unlike you know a
+5:21
+couple of years ago when pi spark or
+5:22
+python was a second class citizen in the
+5:24
+world of data engineering today python
+5:26
+is very much a first class Citizen and
+5:28
+can be used in a lot of the distributed
+5:29
+computing Frameworks so just to
+5:31
+reiterate what I would suggest is uh
+5:33
+going ahead and picking up Java or Scala
+5:35
+after you have your first job as a data
+5:37
+engineer and you might find out that
+5:39
+it's something that you don't even need
+5:39
+need to learn by that time so while they
+5:42
+don't have it in this course I don't
+5:43
+think that's necessarily a bad thing
+5:45
+because it might just create too much
+5:46
+stuff for people to learn honestly bash
+5:48
+stands for Born Again shell and
+5:50
+basically refers to the scripting
+5:51
+language that you use in order to access
+5:53
+your terminal or your command prompt uh
+5:55
+the terminal or command prompt is just
+5:57
+how you interact with computers using
+5:59
+commands instead of using the graphical
+6:01
+user interface and this is important for
+6:03
+data Engineers to know because
+6:04
+oftentimes you'll be interfacing with
+6:06
+cloud with either databases or with like
+6:08
+cloud services and a lot of those
+6:10
+services use terminals in order to you
+6:13
+know interact with you it's usually the
+6:15
+fastest way to get things done in many
+6:17
+Computing systems so they teach this in
+6:19
+course two when you're learning git one
+6:21
+thing I'm really glad that they do is
+6:23
+that the uh so course to where you're
+6:24
+learning get ND command line uh they
+6:27
+don't spend too much time on it based on
+6:28
+the length of the course it looks like
+6:29
+you could you know knock that one out in
+6:31
+a weekend honestly because while it
+6:33
+looks very complicated the terminal is
+6:34
+generally quite easy to use and quite
+6:36
+easy to learn so I'm glad they don't
+6:38
+spend too much time on it one thing I
+6:40
+will say that I think this course
+6:41
+actually is missing is an overview of
+6:43
+cloud services so cloud services talks
+6:46
+about things like AWS gcp Azure um you
+6:49
+know those basically like running stuff
+6:51
+in the cloud so if you're going to
+6:53
+become a data engineer in the modern
+6:54
+Market a lot of businesses are moving a
+6:57
+lot of their uh stuff a lot of their
+6:59
+data a lot of their data warehousing
+7:00
+their databases into the cloud and a lot
+7:02
+of the coolest tools that data
+7:03
+scientists use today like databricks for
+7:05
+example um a lot of them are cloud-based
+7:07
+this course as far as I can tell does
+7:08
+not cover uh even an introduction into
+7:10
+cloud services so if you were to take
+7:12
+this certification I would recommend
+7:14
+also doing a quick introduction into
+7:15
+cloud services learn things like how
+7:17
+Amazon SW or S3 Works um ec2 instances
+7:20
+and like redshift basic databasing or
+7:23
+the equivalent Azure services or the
+7:24
+equivalent gcp Services if I were you so
+7:26
+I would say that's probably the only
+7:27
+technical skills or set of technical
+7:29
+skills that this course doesn't cover
+7:31
+that I wish it covers I can kind of
+7:33
+understand why they didn't do that cloud
+7:34
+services are changing so quickly every
+7:36
+single year
+7:37
+um the the joke is that every single
+7:39
+year AWS releases you know 100 new
+7:41
+services that no one's ever going to use
+7:42
+again
+7:43
+um and because of that like it looks
+7:45
+like they were really trying to go for a
+7:46
+course that could stand the test of time
+7:47
+it would be useful even you know five
+7:49
+six ten years down the line so a lot of
+7:51
+the skills they teach over here will
+7:53
+probably be useful even like 10 years
+7:54
+down the line
+7:55
+um but cloud services change so often I
+7:57
+can see why they didn't uh actually
+7:58
+introduce that into the course but it is
+8:00
+something I would recommend you learn on
+8:01
+the side after you finish the
+8:03
+certification if you're interested
+8:04
+overall outside the cloud Technologies I
+8:06
+believe that this course actually this
+8:07
+certification actually does go over the
+8:09
+most important aspects of the data
+8:11
+engineering world that you need in order
+8:13
+to actually become a entry-level data
+8:15
+engineer and I need to reiterate an
+8:17
+entry-level data engineer there is
+8:19
+obviously a lot more um like if you if
+8:21
+you went and showed this to a
+8:22
+professional data engineer they might
+8:23
+say oh there's so much more that you
+8:24
+need to know you know like maybe you
+8:25
+should know a jvm language but I think
+8:27
+that making a good course is about
+8:28
+striking that balance between providing
+8:30
+enough content for people to feel like
+8:31
+they're learning a lot um and to
+8:33
+actually learn a lot but not teaching
+8:34
+them so much that they don't actually
+8:37
+complete the course I would not be
+8:38
+surprised if a lot of these courses just
+8:39
+don't have great completion rates
+8:40
+because a lot of people pick stuff up
+8:42
+and just immediately drop it so
+8:44
+um I think they struck a pretty decent
+8:45
+balance I wish there was an introduction
+8:46
+into Cloud Technologies but you know you
+8:48
+could always pick up that stuff on the
+8:49
+side and I'll probably release the video
+8:50
+on this channel where you can learn that
+8:52
+as well so I need to be very clear
+8:53
+outside of the jobs on the job board and
+8:56
+the 200 plus companies that have
+8:57
+committed to sourcing Talent from these
+8:59
+uh from the certificate holders in this
+9:01
+Coursera course a certification is not
+9:03
+something that most companies really
+9:05
+care about in the industry of data
+9:07
+engineering data science or data
+9:09
+analytics an exception does need to be
+9:10
+made for like the AWS certifications the
+9:12
+gcp certifications and the Azure
+9:13
+certifications given out by their
+9:15
+respective companies unlike a lot of
+9:16
+other people though I don't believe
+9:17
+certifications are useless I think they
+9:19
+serve one of two major purposes one is
+9:21
+that you do get access to the meta job
+9:23
+board which as far as we can tell meta
+9:25
+has committed to helping ensure that
+9:27
+their certificate holders do hold a
+9:28
+competitive advantage in actually
+9:30
+getting a job using the certificate on
+9:32
+their job board and two a certificate is
+9:35
+a very concrete achievement and it is an
+9:37
+achievement in my opinion but it's a
+9:38
+very concrete object effective or
+9:40
+achievement for you to strive for in
+9:42
+order to actually finish a course I
+9:44
+would not be surprised if most courses
+9:46
+most online courses
+9:48
+um even if they are completely free have
+9:49
+lower than 10 completion rates I
+9:52
+actually have a video and I have quite a
+9:54
+few videos where I provide the code for
+9:57
+people in order to actually like code
+9:59
+along with me right coding is not a
+10:00
+spectator sport you need to code a logic
+10:02
+like you need to be typing out stuff in
+10:03
+order to understand what's going on and
+10:05
+I can tell you for a fact that of the
+10:08
+number of views I get out of those
+10:09
+videos fewer than one percent of people
+10:11
+actually ever download the code I have a
+10:12
+Tracker so I can determine like I can
+10:14
+see how many people have actually like
+10:15
+even clicked on the link and it's fewer
+10:17
+than one percent most people
+10:19
+um passively watch courses and don't
+10:21
+actually uh commit to learning the
+10:23
+materials inside the courses a
+10:25
+certification can help ensure that you
+10:26
+do commit to that for me personally I
+10:28
+have a Google tensorflow certification
+10:30
+and while the certification itself did
+10:32
+not help me get a job it did force me to
+10:34
+learn the skills to where I can
+10:35
+confidently say I do know Google
+10:36
+tensorflow right now one really cool
+10:38
+thing about Coursera is that they allow
+10:39
+allow you to audit their course for free
+10:41
+auditing the course just like in college
+10:43
+means that you get to get all the
+10:45
+Learning Materials but you don't get to
+10:47
+do the actual assignments and you don't
+10:48
+get the certification but you can do all
+10:50
+of the Learning Materials the videos and
+10:52
+stuff for free and so I highly recommend
+10:54
+trying this out prior to actually buying
+10:56
+the course if you want to buy the course
+10:57
+you can buy these certification for 49
+10:59
+US dollars or you can buy it on Coursera
+11:02
+plus where you get access to this course
+11:04
+along with 7 000 other courses including
+11:06
+the excellent Google data analyst
+11:08
+certification course for 59 a month or
+11:10
+3.99 a year Corsair will be running a
+11:12
+promotion very soon Link in the
+11:14
+description below with some details that
+11:15
+will allow you to get the subscription
+11:17
+for Coursera Plus for 299 instead of the
+11:19
+normal 3.99 per year I do highly
+11:21
+recommend checking out the course
+11:23
+through an audit first but if you are so
+11:25
+interested in checking out the course
+11:27
+please use the link in the description
+11:28
+below as I get a small commission for
+11:30
+that and it doesn't cost you any extra
+11:31
+and it's a great way to support the
+11:33
+channel also if you live in cities like
+11:34
+New York then the department of learning
+11:36
+sometimes has a deal with Corsair where
+11:39
+they will help fund your learning for
+11:41
+free especially if you're unemployed so
+11:43
+make sure and that your city or state
+11:45
+government doesn't have a benefit for
+11:48
+you to use Corsair because Coursera does
+11:49
+team up with a lot of cities and states
+11:51
+to help offer their resources like the
+11:53
+actual certification for free if you are
+11:55
+interested in doing the certification
+11:56
+feel free to click on my link in the
+11:58
+description below it is an affiliate
+11:59
+link I do get a small commission off of
+12:00
+it um it does not raise the price on you
+12:02
+at all it's just a way to support the
+12:03
+channel and show
+12:05
+um sponsors like Coursera who thank you
+12:06
+so much for sponsoring this channel that
+12:08
+my channel is a great way for helping
+12:09
+people helping people discover new ways
+12:12
+that they can learn thank you guys so
+12:13
+much for joining the channel today and I
+12:15
+hope you have a good day
+
+
+
+
+
+
+
