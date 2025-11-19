@@ -1,7 +1,0 @@
-
-Cat
-Dog
-Bear
-Elephant
-Tiger
-Horse
